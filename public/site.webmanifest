@@ -1,0 +1,22 @@
+{
+  "name": "Buildora Studio — Digital Development Agency",
+  "short_name": "Buildora",
+  "description": "We design and build high-performance websites, apps and cloud solutions that grow businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04060d",
+  "theme_color": "#04060d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

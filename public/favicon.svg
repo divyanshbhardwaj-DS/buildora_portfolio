@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e1d44" />
+      <stop offset="0.55" stop-color="#070d20" />
+      <stop offset="1" stop-color="#03050c" />
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5b9bff" stop-opacity="0.7" />
+      <stop offset="0.5" stop-color="#2f6bff" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#22e3ff" stop-opacity="0.6" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="20" y1="16" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3f7dff" />
+      <stop offset="0.55" stop-color="#249dff" />
+      <stop offset="1" stop-color="#22e3ff" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.78" cy="0.16" r="0.62">
+      <stop offset="0" stop-color="#2f9bff" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#2f9bff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="18" fill="url(#bg)" />
+  <rect x="1" y="1" width="62" height="62" rx="18" fill="url(#halo)" />
+  <rect x="1" y="1" width="62" height="62" rx="18" stroke="url(#edge)" stroke-width="2" />
+  <path
+    d="M22 17.5h11.5a6.6 6.6 0 0 1 0 13.2H22M22 30.7h13a7.7 7.7 0 0 1 0 15.4H22M22 17.5v28.6"
+    fill="none"
+    stroke="url(#stroke)"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="47" cy="16.5" r="2.7" fill="#22e3ff" />
+  <circle cx="47" cy="16.5" r="6" fill="#22e3ff" opacity="0.2" />
+</svg>

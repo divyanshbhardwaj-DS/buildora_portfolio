@@ -1,0 +1,328 @@
+.about {
+  position: relative;
+  overflow: clip;
+}
+
+.about::before {
+  content: '';
+  position: absolute;
+  top: 12%;
+  left: -240px;
+  width: 620px;
+  height: 620px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(47, 107, 255, 0.16), transparent 64%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.about::after {
+  content: '';
+  position: absolute;
+  right: -220px;
+  bottom: 4%;
+  width: 560px;
+  height: 560px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(34, 227, 255, 0.08), transparent 64%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.head {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: end;
+  gap: clamp(24px, 4vw, 64px);
+  margin-bottom: clamp(44px, 5.5vw, 70px);
+}
+
+.headLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+
+.headTitle {
+  font-size: clamp(2rem, 3.9vw, 3.15rem);
+  line-height: 1.07;
+  letter-spacing: -0.035em;
+}
+
+.headCopy {
+  padding-bottom: 0.35rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.15vw, 1.075rem);
+  line-height: 1.78;
+  text-wrap: pretty;
+}
+
+.body {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(24px, 3.2vw, 44px);
+  align-items: start;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(26px, 3.4vw, 38px);
+  min-width: 0;
+}
+
+.copy {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+
+.copy strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* Studio pillars */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 1.75rem;
+}
+
+.pillar {
+  position: relative;
+  padding-top: 1.05rem;
+  border-top: 1px solid rgba(132, 162, 255, 0.14);
+}
+
+.pillar::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 34px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+}
+
+.pillarIndex {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: var(--cyan-soft);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+}
+
+.pillarLabel {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.pillarDetail {
+  margin-top: 0.2rem;
+  color: var(--dim);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Mission & vision */
+.pvStack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  min-width: 0;
+}
+
+.pvCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+  padding: clamp(1.35rem, 2.2vw, 1.75rem);
+  border-radius: var(--radius-lg);
+}
+
+.pvIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  flex: none;
+  border: 1px solid rgba(120, 180, 255, 0.26);
+  border-radius: 15px;
+  background:
+    radial-gradient(120% 120% at 20% 0%, rgba(70, 160, 255, 0.38), transparent 60%),
+    linear-gradient(160deg, rgba(24, 44, 92, 0.92), rgba(9, 17, 38, 0.92));
+  color: var(--cyan-soft);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 14px 28px -18px rgba(47, 107, 255, 0.8);
+  transition: transform 0.5s var(--ease-out), color 0.4s ease;
+}
+
+.pvCard:hover .pvIcon {
+  transform: scale(1.06) rotate(-4deg);
+  color: #ffffff;
+}
+
+.pvTitle {
+  margin-bottom: 0.45rem;
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.pvBody {
+  color: var(--muted);
+  font-size: 0.955rem;
+  line-height: 1.72;
+  text-wrap: pretty;
+}
+
+.pvTag {
+  display: inline-block;
+  margin-bottom: 0.7rem;
+  color: var(--cyan-soft);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Reasons panel */
+.reasonsWrap {
+  position: relative;
+  z-index: 1;
+  margin-top: clamp(24px, 3.2vw, 44px);
+}
+
+.reasons {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(24px, 3.4vw, 48px);
+  padding: clamp(1.6rem, 3vw, 2.5rem);
+  border-radius: var(--radius-xl);
+  background:
+    radial-gradient(680px 320px at 8% 0%, rgba(47, 107, 255, 0.2), transparent 64%),
+    linear-gradient(165deg, rgba(20, 33, 64, 0.62) 0%, rgba(10, 17, 36, 0.78) 55%, rgba(7, 12, 26, 0.86) 100%);
+}
+
+.reasonsIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+  min-width: 0;
+}
+
+.reasonsEyebrow {
+  color: var(--cyan-soft);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.reasonsTitle {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+}
+
+.reasonsText {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 24rem;
+}
+
+.reasonsList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.reason {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid rgba(132, 162, 255, 0.11);
+  border-radius: 18px;
+  background: rgba(8, 14, 30, 0.55);
+  color: var(--text-soft);
+  font-size: 0.905rem;
+  line-height: 1.6;
+  transition: border-color 0.35s ease, background-color 0.35s ease, transform 0.45s var(--ease-out);
+}
+
+.reason:hover {
+  transform: translateY(-2px);
+  border-color: rgba(110, 190, 255, 0.32);
+  background: rgba(20, 36, 72, 0.55);
+}
+
+.reasonCheck {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, rgba(47, 107, 255, 0.9), rgba(34, 227, 255, 0.8));
+  color: #ffffff;
+  box-shadow: 0 6px 16px -8px rgba(47, 150, 255, 0.9);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 1.25rem;
+  }
+
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reasons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reasonsText {
+    max-width: 36rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .pillars {
+    gap: 1.25rem 1.25rem;
+  }
+
+  .reasonsList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pvCard {
+    gap: 1rem;
+  }
+
+  .pvIcon {
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+  }
+}

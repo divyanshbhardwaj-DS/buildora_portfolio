@@ -1,0 +1,69 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  line-height: 1;
+}
+
+.mark {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  filter: drop-shadow(0 8px 18px rgba(40, 120, 255, 0.35));
+  transition: transform 0.5s var(--ease-out), filter 0.5s ease;
+}
+
+.logo:hover .mark {
+  transform: rotate(-5deg) scale(1.04);
+  filter: drop-shadow(0 10px 24px rgba(50, 170, 255, 0.5));
+}
+
+.word {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.wordMain {
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 1.34rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+
+.wordSub {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--cyan-soft);
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wordSub::before {
+  content: '';
+  width: 14px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--cyan), transparent);
+  opacity: 0.85;
+}
+
+.lg .mark {
+  width: 50px;
+  height: 50px;
+}
+
+.lg .wordMain {
+  font-size: 1.62rem;
+}
+
+.lg .wordSub {
+  font-size: 0.62rem;
+}
